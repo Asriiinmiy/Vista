@@ -1,0 +1,47 @@
+# 摄影署名
+
+所有内置照片选自 Unsplash 免费图库，按 [Unsplash License](https://unsplash.com/license) 本地缩放并转为 WebP。仅作氛围与内容示意，画面人物与虚构账号无关，非现场凭证。正式上线需替换为与景点、点位对应的授权内容。
+
+| public/p | 摄影师 | 来源 |
+| --- | --- | --- |
+| lake.webp | [@bailey1225](https://unsplash.com/@bailey1225) | [照片页](https://unsplash.com/photos/canoes-glide-on-a-turquoise-lake-surrounded-by-mountains-_GkR5_nvriY) |
+| woods.webp | [@chiclaudia](https://unsplash.com/@chiclaudia) | [照片页](https://unsplash.com/photos/green-trees-beside-lake-during-daytime-N9vsB6OEeKM) |
+| snow.webp | [@zbao](https://unsplash.com/@zbao) | [照片页](https://unsplash.com/photos/snow-covered-mountain-during-daytime-8tBIAFmoNEA) |
+| town.webp | [@shawnanggg](https://unsplash.com/@shawnanggg) | [照片页](https://unsplash.com/photos/traditional-chinese-bridge-and-pagoda-reflected-in-water-VC3Ub7xviqc) |
+| sea.webp | [@jrpischke](https://unsplash.com/@jrpischke) | [照片页](https://unsplash.com/photos/birds-flying-over-the-sea-during-sunset-xVSyLQxEprw) |
+| walk.webp | [@benjamin_chambon](https://unsplash.com/@benjamin_chambon) | [照片页](https://unsplash.com/photos/people-hiking-on-mountain-trail-zO0le9E7Ono) |
+| blue.webp | [@vradenburg](https://unsplash.com/@vradenburg) | [照片页](https://unsplash.com/photos/turquoise-lake-reflecting-snow-capped-mountains-GA09PKfRIQY) |
+| path.webp | [@lucabravo](https://unsplash.com/@lucabravo) | [照片页](https://unsplash.com/photos/body-of-water-surrounded-by-pine-trees-during-daytime-ESkw2ayO2As) |
+| fog.webp | [@sidphoto](https://unsplash.com/@sidphoto) | [照片页](https://unsplash.com/photos/a-foggy-lake-surrounded-by-tall-grass-and-trees-dDKjrFzijbM) |
+| food.webp | [@mab_studio](https://unsplash.com/@mab_studio) | [照片页](https://unsplash.com/photos/round-white-bowl-with-ramen-and-egg-rAyCBQTH7ws) |
+| train.webp | [@dokae](https://unsplash.com/@dokae) | [照片页](https://unsplash.com/photos/person-wearing-mask-sits-on-a-train-9oEskp18WNk) |
+| art.webp | [@robert_lens](https://unsplash.com/@robert_lens) | [照片页](https://unsplash.com/photos/people-viewing-paintings-in-a-museum-gallery-5yPvSf3bc6g) |
+| hill.webp | [@acoco](https://unsplash.com/@acoco) | [照片页](https://unsplash.com/photos/aerial-photography-of-rock-formation-surrounded-with-trees-eHBL70GPj34) |
+| temple.webp | [@marcojodoin](https://unsplash.com/@marcojodoin) | [照片页](https://unsplash.com/photos/brown-and-green-pagoda-on-body-of-water-near-mountain-under-blue-sky-during-daytime-VHw-2w8zPFY) |
+| alone.webp | [@_karsten](https://unsplash.com/@_karsten) | [照片页](https://unsplash.com/photos/person-hiking-ridge-in-schwende-rute-0XEvK65FyeM) |
+| hike.webp | [@toomastartes](https://unsplash.com/@toomastartes) | [照片页](https://unsplash.com/photos/hikers-on-trail-toward-mountain-peaks-Yizrl9N_eDA) |
+| dusk.webp | [@fotodruk](https://unsplash.com/@fotodruk) | [照片页](https://unsplash.com/photos/a-vibrant-sunset-over-mountains-and-ocean-VCGXA-K_51s) |
+| girl.webp | [@hiresayan](https://unsplash.com/@hiresayan) | [照片页](https://unsplash.com/photos/a-woman-points-to-vast-snow-covered-mountains-X09Yq6zpk34) |
+| man.webp | [@mantashesthaven](https://unsplash.com/@mantashesthaven) | [照片页](https://unsplash.com/photos/man-holding-luggage-photo-_g1WdcKcV3w) |
+| tour.webp | [@sprucejpg](https://unsplash.com/@sprucejpg) | [照片页](https://unsplash.com/photos/two-people-walk-past-the-chandos-pub-in-the-city-04rHW_yrGaM) |
+| sky.webp | [@ansgarscheffold](https://unsplash.com/@ansgarscheffold) | [照片页](https://unsplash.com/photos/lake-in-the-middle-of-green-mountains-z_f2JrBRbOg) |
+| canoe.webp | [@mattyfours](https://unsplash.com/@mattyfours) | [照片页](https://unsplash.com/photos/assorted-color-boats-on-body-of-water-ycv7guIlR9c) |
+| hall.webp | [@dannie_jing](https://unsplash.com/@dannie_jing) | [照片页](https://unsplash.com/photos/assorted-paintings-on-white-painted-wall-3GZlhROZIQg) |
+| coast.webp | [@cristofer](https://unsplash.com/@cristofer) | [照片页](https://unsplash.com/photos/beach-seashore-during-sunset-uQDRDqpYJHI) |
+| cloud.webp | [@sorasagano](https://unsplash.com/@sorasagano) | [照片页](https://unsplash.com/photos/misty-lake-shore-with-trees-and-rocks-Yw03138NokA) |
+| city.webp | [@izeberg](https://unsplash.com/@izeberg) | [照片页](https://unsplash.com/photos/golden-temple-complex-on-a-hillside-overlooking-water-87y8aw-40Fo) |
+| glacier.webp | [@snapper542](https://unsplash.com/@snapper542) | [照片页](https://unsplash.com/photos/green-lake-near-green-mountains-under-white-clouds-during-daytime-DJyvMB_EgGs) |
+| mirror.webp | [@shotfromdeep](https://unsplash.com/@shotfromdeep) | [照片页](https://unsplash.com/photos/turquoise-lake-reflects-majestic-mountains-under-a-cloudy-sky-E85SXZ5kg-k) |
+| roof.webp | [@kacapic](https://unsplash.com/@kacapic) | [照片页](https://unsplash.com/photos/snow-capped-mountains-rise-above-traditional-tiled-rooftops-at-sunset-zTzP-E9IVRY) |
+| door.webp | [@brandialxndra](https://unsplash.com/@brandialxndra) | [照片页](https://unsplash.com/photos/closed-blue-door-bHBYXwC-c94) |
+| pup.webp | [@flo_raw](https://unsplash.com/@flo_raw) | [照片页](https://unsplash.com/photos/a-golden-retriever-puppy-sleeps-on-a-wooden-floor-wrX35yDJCj8) |
+| lantern.webp | [@heyemmby](https://unsplash.com/@heyemmby) | [照片页](https://unsplash.com/photos/a-narrow-alley-with-lanterns-lit-up-at-night-0GBI4AwKxT8) |
+| harbour.webp | [@ellenaalice](https://unsplash.com/@ellenaalice) | [照片页](https://unsplash.com/photos/boat-on-ocean-n1qekSkjhXQ) |
+| white.webp | [@biron](https://unsplash.com/@biron) | [照片页](https://unsplash.com/photos/snowy-mountain-JVtcrWcbj1c) |
+| shore.webp | [@kees_streefkerk](https://unsplash.com/@kees_streefkerk) | [照片页](https://unsplash.com/photos/empty-seashore-Adl90-aXYwA) |
+| traveller.webp | [@hollymandarich](https://unsplash.com/@hollymandarich) | [照片页](https://unsplash.com/photos/person-carrying-yellow-and-black-backpack-walking-between-green-plants-UVyOfX3v0Ls) |
+| lane.webp | [@archternoon](https://unsplash.com/@archternoon) | [照片页](https://unsplash.com/photos/traditional-wooden-building-with-flowers-and-red-lanterns-Ijk731nahNA) |
+| backpack.webp | [@trail_mix_mike](https://unsplash.com/@trail_mix_mike) | [照片页](https://unsplash.com/photos/hiker-looking-at-a-serene-mountain-lake-landscape-657qqRh3TO4) |
+| north.webp | [@joelvodell](https://unsplash.com/@joelvodell) | [照片页](https://unsplash.com/photos/2-person-on-boat-at-lake-during-daytime-TApAkERW5pQ) |
+| watch.webp | [@idahosam](https://unsplash.com/@idahosam) | [照片页](https://unsplash.com/photos/denali-mountain-above-green-tundra-rLBewYnoi6I) |
+| guide.webp | [@guilhermestecanella](https://unsplash.com/@guilhermestecanella) | [照片页](https://unsplash.com/photos/woman-standing-on-middle-of-road-_dH-oQF9w-Y) |

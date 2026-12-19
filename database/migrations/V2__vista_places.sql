@@ -1,0 +1,26 @@
+INSERT INTO place (id, name, city, theme, photo, title, sort_order) VALUES
+('lake', '雾岚湖', '云岭', '湖泊', 'lake', '湖光里，等一场雾散', 0),
+('snow', '梅里雪山', '云南', '雪山', 'snow', '第一束光，落在雪山上', 1),
+('sea', '大鹏半岛', '深圳', '海边', 'sea', '沿着海岸，追一场日落', 2),
+('town', '丽江古城', '云南', '人文', 'town', '在古城，遇见慢时光', 3),
+('hill', '元阳梯田', '云南', '徒步', 'hill', '在云上，走进梯田', 4),
+('art', '海湾美术馆', '深圳', '看展', 'art', '海风吹进了美术馆', 5),
+('temple', '湖畔博物馆', '云岭', '看展', 'temple', '沿着湖岸看旧时光', 6),
+('city', '松赞林寺', '云南', '人文', 'city', '山脚下的一日', 7);
+INSERT INTO spot (id, place_id, name) VALUES
+('lake0', 'lake', '北岸观景台'),
+('lake1', 'lake', '南入口'),
+('snow0', 'snow', '飞来寺'),
+('snow1', 'snow', '山脚'),
+('sea0', 'sea', '海边栈道'),
+('sea1', 'sea', '沙滩'),
+('town0', 'town', '石桥'),
+('town1', 'town', '古城口'),
+('hill0', 'hill', '观景台'),
+('hill1', 'hill', '村口'),
+('art0', 'art', '展厅'),
+('art1', 'art', '西门'),
+('temple0', 'temple', '主馆'),
+('temple1', 'temple', '东门'),
+('city0', 'city', '山脚'),
+('city1', 'city', '广场');

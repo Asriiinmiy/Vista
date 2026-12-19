@@ -1,0 +1,28 @@
+server:
+  address: 127.0.0.1
+  port: ${VISTA_PORT:8080}
+  error:
+    include-message: never
+spring:
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 11MB
+  application:
+    name: vista
+  datasource:
+    url: ${VISTA_DB_URL:jdbc:mysql://127.0.0.1:3307/vista?sslMode=REQUIRED&connectionTimeZone=UTC&characterEncoding=UTF-8}
+    username: ${VISTA_DB_USER:vista_app}
+    password: ${VISTA_DB_PASSWORD:}
+    hikari:
+      maximum-pool-size: 6
+  flyway:
+    clean-disabled: true
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+vista:
+  jwt-key: ${VISTA_JWT_KEY:}
+mybatis-plus:
+  global-config:
+    banner: false

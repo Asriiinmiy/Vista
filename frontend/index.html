@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" />
+    <script>
+      if (
+        /AppleWebKit/.test(navigator.userAgent) &&
+        (!/Chrome|Chromium|Edg\//.test(navigator.userAgent) ||
+          /iPhone|iPad|iPod/.test(navigator.userAgent))
+      ) {
+        document.documentElement.dataset.engine = 'webkit'
+      }
+    </script>
+    <title>Vista 望野</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,476 @@
+.tripLayout {
+  display: grid;
+  grid-template-columns: 22% minmax(0, 1fr) 27%;
+  align-items: start;
+  gap: 3%;
+  margin-top: 14px;
+}
+.itinerary h1 {
+  font-size: 24px;
+}
+.itinerary {
+  border-right: 1px solid var(--line);
+  padding-right: 26px;
+}
+.itinerary img {
+  aspect-ratio: 1.95;
+}
+.days {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.days button {
+  justify-content: space-between;
+  padding: 10px 14px;
+  font-size: 14px;
+  border-radius: var(--radius);
+  position: relative;
+}
+.next {
+  flex-direction: column;
+  align-items: start;
+  background: var(--mist);
+  color: var(--ink);
+  padding: 20px 24px;
+  border-radius: var(--radius);
+  gap: 2px;
+  text-align: left;
+}
+.next:hover {
+  color: var(--ink);
+  background: var(--selected);
+}
+.next strong {
+  font-size: 32px;
+  color: var(--action);
+}
+.next span {
+  font-size: 14px;
+}
+.stop {
+  display: grid;
+  grid-template-columns: 58px 40px 1fr;
+  gap: 8px;
+  align-items: start;
+}
+.time {
+  font-size: 17px;
+  padding-top: 13px;
+}
+.stem {
+  position: relative;
+  height: 100%;
+  text-align: center;
+}
+.stem svg {
+  width: 34px;
+  height: 34px;
+  padding: 8px;
+  background: var(--selected);
+  border-radius: 50%;
+  margin-top: 10px;
+  color: var(--action);
+}
+.stop:not(:last-child) .stem:after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 44px;
+  bottom: -10px;
+  border-left: 1px solid var(--line);
+}
+.picked .stem svg {
+  color: white;
+  background: var(--action);
+}
+.stop .node {
+  padding: 6px 12px 10px;
+  border-radius: var(--radius);
+  position: relative;
+  margin-bottom: 8px;
+}
+.picked .node {
+  background: var(--mist);
+  outline: 1px solid var(--line);
+}
+.nodeTitle {
+  justify-content: start;
+  display: flex;
+  width: 100%;
+  text-align: left;
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+.nodeTitle svg {
+  width: 16px;
+  color: var(--dim);
+}
+.nodeTitle svg:last-child {
+  margin-left: auto;
+}
+.node p,
+.node small {
+  font-size: 14px;
+  display: block;
+  color: var(--dim);
+}
+.node .observationLink {
+  font-size: 14px;
+  color: var(--action);
+  line-height: 44px;
+}
+.order {
+  display: flex;
+  justify-content: end;
+  margin-block: -8px;
+}
+.order button {
+  width: 44px;
+  color: var(--dim);
+}
+.ticket {
+  padding: 14px 0;
+  border-block: 1px dashed var(--line);
+}
+.ticket b {
+  margin-right: 10px;
+}
+.ticket small {
+  display: block;
+}
+.closeDetail {
+  display: none;
+}
+.rightPane .detail {
+  overflow-wrap: anywhere;
+}
+.reminders {
+  border-top: 1px dashed var(--line);
+  padding-top: 16px;
+}
+@media (max-width: 1100px) {
+  .tripLayout {
+    grid-template-columns: 28% minmax(0, 1fr);
+  }
+  .rightPane {
+    display: contents;
+  }
+  .rightPane > .empty {
+    display: none;
+  }
+  .rightPane .show {
+    padding: 0;
+    border: 0;
+  }
+}
+@media (max-width: 860px) {
+  .tripLayout {
+    display: block;
+    margin: 0;
+  }
+  .itinerary {
+    border: none;
+    padding: 0;
+    margin-bottom: 14px;
+  }
+  .itinerary img {
+    display: none;
+  }
+  .days {
+    flex-direction: row;
+    overflow: auto;
+    scrollbar-width: none;
+  }
+  .days button {
+    flex-direction: column;
+    padding: 7px 14px;
+    gap: 2px;
+    flex: none;
+    font-size: 13px;
+  }
+  .itinerary.stack {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+  }
+  .itinerary h1,
+  .itinerary > small,
+  .days {
+    grid-column: 1/-1;
+  }
+  .itinerary > small br {
+    display: none;
+  }
+  .tripLayout > section.stack {
+    gap: 10px;
+  }
+  .tripLayout > section > div > h2 {
+    font-size: 17px;
+  }
+  .tripLayout > section > div > h2 svg {
+    display: none;
+  }
+  .itinerary.stack {
+    gap: 6px;
+  }
+  .tripLayout .primary {
+    padding-inline: 11px;
+  }
+  .next {
+    padding: 10px 16px;
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .next span:last-child {
+    grid-column: 1/-1;
+  }
+  .next span {
+    font-size: 13px;
+  }
+  .next strong {
+    font-size: 24px;
+  }
+  .stop {
+    grid-template-columns: 48px 32px minmax(0, 1fr);
+    gap: 4px;
+  }
+  .time {
+    font-size: 15px;
+  }
+  .stem svg {
+    width: 29px;
+    height: 29px;
+    padding: 6px;
+  }
+  .nodeTitle {
+    font-size: 15px;
+  }
+  .stop .node {
+    padding-inline: 8px;
+  }
+  .stop:not(:last-child) .stem:after {
+    top: 39px;
+  }
+}
+.tripHeading {
+  margin-bottom: 18px;
+}
+.tripTabs.row {
+  gap: 28px;
+  justify-content: center;
+}
+.tripTabs a {
+  width: 46px;
+}
+.tripLayout .next {
+  background: #edf5fb;
+  gap: 5px;
+}
+.tripLayout .next:hover {
+  background: var(--selected);
+}
+.next span:first-child {
+  color: var(--action);
+  font-weight: 600;
+}
+.next strong {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+.detail.stack {
+  gap: 12px;
+}
+.detail .stack {
+  gap: 6px;
+}
+.detail h2 {
+  font-size: 21px;
+}
+.detail h3 {
+  font-size: 16px;
+}
+.detail p {
+  font-size: 15px;
+}
+.itinerary h1 {
+  font-size: 22px;
+}
+.days .on {
+  font-weight: 600;
+}
+.tripLayout .observationLink {
+  display: block;
+  white-space: normal;
+  line-height: 1.6;
+  padding-top: 8px;
+  overflow-wrap: anywhere;
+}
+.saveBar {
+  position: sticky;
+  bottom: -1px;
+  z-index: 1;
+  background: #fff;
+  padding: 10px 0 calc(12px + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+}
+.saveBar button {
+  width: 100%;
+}
+.saveBar p {
+  margin-bottom: 6px;
+}
+.editor input,
+.editor select {
+  scroll-margin-block: 100px;
+}
+.sheet .editor {
+  gap: 12px;
+}
+.sheet:has(.editor) > .row:first-child {
+  padding: 10px 0;
+}
+.tripHeading .tripTabs {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.days button:focus-visible,
+.chips button:focus-visible,
+.dateRail button:focus-visible {
+  outline-offset: -3px;
+}
+@media (max-width: 860px) {
+  .itinerary .days button {
+    min-width: 86px;
+    padding-inline: 9px;
+  }
+  .tripLayout .next strong {
+    font-size: 23px;
+  }
+  .tripLayout .next span {
+    white-space: normal;
+  }
+  .itinerary .days {
+    scroll-padding-inline: 6px;
+  }
+}
+@media (max-width: 860px) {
+  .tripHeading {
+    margin-bottom: 9px;
+  }
+  .tripTabs.row {
+    gap: 10px;
+  }
+  .itinerary h1 {
+    font-size: 20px;
+  }
+  .tripLayout .next {
+    column-gap: 7px;
+    row-gap: 0;
+    padding: 12px;
+  }
+  .tripLayout .next strong {
+    font-size: 22px;
+  }
+  .tripLayout .next span:first-child {
+    font-size: 12px;
+  }
+  .tripLayout .next span:last-child {
+    padding-top: 4px;
+  }
+  .tripLayout .next span svg {
+    width: 16px;
+  }
+  .tripLayout .text,
+  .tripHeading .text {
+    font-size: 13px;
+  }
+  .tripLayout .primary {
+    font-size: 13px;
+  }
+  .tripLayout > section > div.row {
+    gap: 5px;
+  }
+}
+.observationLink svg {
+  height: 16px;
+  width: 16px;
+}
+
+.tripTools.row {
+  gap: 2px;
+  grid-column: 1/-1;
+  border-top: 1px solid var(--line);
+  padding-top: 6px;
+  justify-content: flex-end;
+}
+.tripTools .icon svg {
+  width: 19px;
+  height: 19px;
+}
+.tripTotal {
+  font-size: 13px;
+  color: var(--dim);
+  display: flex;
+  gap: 4px 9px;
+  align-items: baseline;
+  flex-wrap: wrap;
+  overflow-wrap: anywhere;
+}
+.tripTotal b {
+  color: var(--ink);
+  font-size: 16px;
+}
+.dayActions.row {
+  gap: 16px;
+}
+.dayActions .primary {
+  background: var(--glacier);
+  border-radius: 24px;
+}
+@media (max-width: 1100px) {
+  .tripTools.row {
+    padding-top: 0;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .itinerary.stack {
+    display: flex;
+    gap: 8px;
+  }
+  .itinerary .days {
+    margin-top: 8px;
+  }
+}
+@media (max-width: 860px) {
+  .tripNav.row {
+    justify-content: space-between;
+    margin-bottom: 16px;
+  }
+  .tripNav.row .tripTabs {
+    position: static;
+    transform: none;
+    order: -1;
+    gap: 20px;
+  }
+  .tripNav.row .tripTabs a {
+    font-size: 16px;
+  }
+  .dayActions.row {
+    gap: 10px;
+  }
+  .dayActions .primary {
+    font-weight: 500;
+  }
+}
+@media (max-width: 360px) {
+  .dayActions.row {
+    gap: 6px;
+  }
+  .dayActions .primary {
+    padding-inline: 8px;
+  }
+}

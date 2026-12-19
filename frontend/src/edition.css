@@ -1,0 +1,302 @@
+.profile .avatar {
+  width: 68px;
+  height: 68px;
+}
+.profile h1 {
+  font-size: 26px;
+}
+
+.messages {
+  max-width: 800px;
+  margin: auto;
+}
+.messages .line {
+  padding: 23px 0;
+}
+.messages .line > svg:first-child {
+  width: 44px;
+  height: 44px;
+  padding: 12px;
+  background: var(--mist);
+  border-radius: 50%;
+}
+.messages .unread > svg:first-child {
+  background: var(--selected);
+  color: var(--action);
+}
+.messages > small {
+  display: block;
+  margin-top: 20px;
+}
+.mateFilter {
+  max-width: 620px;
+}
+.recruits {
+  row-gap: 32px;
+}
+.recruits .portrait {
+  aspect-ratio: 1.78;
+}
+.recruitTime {
+  margin-top: 14px;
+  color: var(--dim);
+  font-size: 15px;
+}
+.recruitTime b {
+  color: var(--action);
+}
+.recruits .line {
+  border: 0;
+  padding: 12px 0;
+  font-size: 14px;
+  gap: 8px;
+}
+.recruits .line small {
+  margin-left: auto;
+  color: var(--action);
+}
+.recruits h3 {
+  margin: 6px 0;
+}
+.chips > b {
+  align-self: center;
+  font-size: 14px;
+  padding-right: 14px;
+  white-space: nowrap;
+  flex: none;
+}
+.locations .portrait {
+  aspect-ratio: 1.13;
+}
+.locations h3 {
+  font-size: 19px;
+}
+.locations .truncate {
+  color: var(--action);
+  margin-top: 5px;
+}
+.place.split {
+  grid-template-columns: 0.9fr 1fr;
+  gap: 5%;
+}
+.placeImage {
+  max-height: 530px;
+}
+.assistant.split {
+  max-width: 1090px;
+  margin: auto;
+  grid-template-columns: 0.91fr 1fr;
+  gap: 7%;
+}
+.assistantTitle {
+  max-width: 1090px;
+  margin-inline: auto;
+}
+.assistant .result > .portrait {
+  aspect-ratio: 0.92;
+  object-position: center 60%;
+}
+.assistant form.stack,
+.assistant .change {
+  gap: 13px;
+}
+.change > .row:nth-child(5) {
+  background: white;
+  padding: 10px;
+}
+.change > .row:nth-child(5) h3 {
+  color: var(--action);
+}
+.assistant form .soft {
+  background: none;
+  border-bottom: 1px solid var(--line);
+  padding: 0 6px;
+}
+.assistant .change > svg {
+  margin: -6px 0 -6px 28px;
+}
+.assistant .change .hint {
+  background: none;
+  padding: 0;
+  margin: 0;
+}
+.departureStrip {
+  display: flex;
+  justify-content: start;
+  background: var(--mist);
+  padding: 18px 24px;
+  gap: 28px;
+  border-radius: var(--radius);
+  color: var(--action);
+}
+.departureStrip b {
+  font-size: 26px;
+}
+
+.tripIndex article {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+.tripIndex article > a:first-child {
+  flex: 1;
+  justify-content: start;
+  gap: 32px;
+}
+
+.tripIndex article > .text {
+  border-left: 1px solid var(--line);
+  padding-inline: 24px;
+}
+.tripIndex img {
+  width: 26%;
+  aspect-ratio: 2.1;
+}
+.tripIndex h2 {
+  margin: 6px 0;
+}
+@media (max-width: 860px) {
+  .place.split,
+  .assistant.split {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+  .place .stack > .row.flow {
+    column-gap: 14px;
+    row-gap: 0;
+  }
+  .place .stack .row.flow > * {
+    padding: 0;
+    font-size: 13px;
+    background: none;
+  }
+  .place .stack .row.flow svg {
+    width: 16px;
+  }
+  .place .stack .row.flow small {
+    font-size: 11px;
+  }
+  .mateFilter select {
+    padding-inline: 5px;
+  }
+  .recruits {
+    row-gap: 16px;
+  }
+  .locations .portrait {
+    aspect-ratio: 0.88;
+  }
+  .assistant .change {
+    gap: 10px;
+  }
+  .tripIndex article {
+    position: relative;
+    gap: 8px;
+    padding-block: 18px;
+  }
+  .tripIndex article > a:first-child {
+    gap: 14px;
+  }
+  .tripIndex img {
+    width: 32%;
+    aspect-ratio: 0.95;
+  }
+  .tripIndex h2 {
+    font-size: 17px;
+  }
+  .tripIndex article > .text {
+    position: absolute;
+    right: 0;
+    bottom: 10px;
+    border: none;
+    padding: 0;
+  }
+
+  .tripIndex article > a div {
+    width: 66%;
+  }
+  .tripIndex article > a small:last-child {
+    display: block;
+    padding-right: 70px;
+  }
+  .departureStrip {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0;
+    padding: 14px;
+    font-size: 14px;
+  }
+  .departureStrip b {
+    font-size: 21px;
+  }
+  .departureStrip span:last-of-type {
+    grid-column: 1/-1;
+  }
+
+  .chips > b {
+    padding-right: 4px;
+  }
+}
+@media (max-width: 385px) {
+  .place .stack > .row.flow {
+    column-gap: 10px;
+  }
+  .place .stack .row.flow > * {
+    gap: 4px;
+  }
+}
+
+@media (min-width: 861px) {
+  main.wrap:has(.assistant) {
+    margin-top: 8px;
+  }
+  .assistantTitle {
+    margin-bottom: 12px;
+  }
+  .assistant form.stack {
+    gap: 10px;
+  }
+  .assistant textarea {
+    min-height: 92px;
+  }
+  .place.split {
+    gap: 4%;
+    grid-template-columns: 1fr 1.18fr;
+  }
+  .place .stack > .row.flow {
+    gap: 18px;
+  }
+}
+@media (max-width: 860px) {
+  .assistant form > .row:last-child {
+    position: sticky;
+    bottom: var(--dock-space);
+    padding-block: 8px;
+    background: #fff;
+    border-top: 1px solid var(--line);
+  }
+}
+
+@media (min-width: 861px) and (max-width: 1040px) {
+  .place .stack > .row.flow {
+    gap: 4px 12px;
+  }
+  .place .stack > .row.flow > * {
+    font-size: 14px;
+  }
+}
+@media (max-width: 860px) {
+  .settings .row.flow button {
+    font-size: 13px;
+  }
+}
+@media (max-width: 480px) {
+  .itinerary .days button {
+    padding: 6px 7px;
+    min-width: 80px;
+  }
+  .itinerary .days {
+    gap: 3px;
+  }
+}

@@ -1,0 +1,91 @@
+@media (forced-colors: none) {
+  html,
+  body * {
+    scrollbar-width: none !important;
+    scrollbar-gutter: auto !important;
+  }
+  ::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+.scrollHint {
+  position: fixed !important;
+  inset: 0 auto auto 0;
+  pointer-events: none;
+  z-index: 2147483646;
+  background: rgba(30, 49, 68, 0.45);
+  box-shadow: 0 0 0 1px #ffffff55;
+  border-radius: 8px;
+  opacity: 0;
+  transition: opacity 180ms ease;
+  contain: strict;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.scrollHint.moving {
+  opacity: 1;
+  transition-duration: 50ms;
+}
+@media (prefers-reduced-motion: reduce) {
+  .scrollHint,
+  .scrollHint.moving {
+    transition: none;
+  }
+}
+body
+  :is(
+    .chips,
+    .days,
+    .libraryTabs,
+    .community .tabs,
+    .compact .books,
+    .themes,
+    .cityTrail,
+    .settingNav,
+    .tagSuggestions,
+    .searchTags,
+    .storyTags:not(.compact)
+  ) {
+  flex-wrap: nowrap !important;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+}
+body
+  :is(
+    .chips,
+    .days,
+    .libraryTabs,
+    .community .tabs,
+    .themes,
+    .cityTrail,
+    .settingNav,
+    .tagSuggestions,
+    .searchTags,
+    .storyTags:not(.compact)
+  )
+  > :is(button, a) {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+@media (pointer: fine) {
+  body
+    :is(
+      .chips,
+      .days,
+      .libraryTabs,
+      .community .tabs,
+      .compact .books,
+      .themes,
+      .cityTrail,
+      .settingNav,
+      .tagSuggestions,
+      .searchTags,
+      .storyTags:not(.compact)
+    ) {
+    scroll-snap-type: none;
+    scroll-behavior: auto;
+  }
+}

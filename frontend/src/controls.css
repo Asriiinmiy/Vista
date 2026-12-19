@@ -1,0 +1,286 @@
+/* Vista · shared controls for page forms and top-layer editors */
+:root {
+  --p-primary-color: var(--action);
+  --p-form-field-border-color: #9eafbd;
+  --p-form-field-hover-border-color: #6387a3;
+  --p-form-field-focus-border-color: var(--action);
+  --p-form-field-focus-ring-color: #34668b26;
+  --p-form-field-border-radius: 10px;
+}
+input:not([type='checkbox'], [type='file'], .p-toggleswitch-input, .p-select-label),
+textarea,
+.vistaSelect.p-select {
+  border-color: #99acbc;
+  border-radius: 10px;
+  color: var(--ink);
+  font-size: 16px;
+  box-shadow: none;
+  transition:
+    border-color 0.18s,
+    box-shadow 0.18s;
+}
+input:focus-visible,
+textarea:focus-visible,
+.vistaSelect.p-select:focus-within {
+  border-color: var(--action);
+  outline: 0;
+  box-shadow: 0 0 0 3px #34668b21;
+}
+input::placeholder,
+textarea::placeholder {
+  color: #607789;
+}
+input.vistaNumber {
+  appearance: textfield;
+}
+.vistaNumber::-webkit-inner-spin-button {
+  appearance: none;
+}
+label > .vistaSelect,
+label > .vistaDate {
+  margin-top: 5px;
+}
+.vistaSelect.p-select,
+.vistaDate.p-datepicker {
+  width: 100%;
+  align-items: center;
+  min-height: 46px;
+}
+.vistaSelect .p-select-label {
+  padding: 10px 0 10px 12px;
+  line-height: 1.4;
+  font-size: 16px;
+  color: inherit;
+}
+.vistaSelect input.p-select-label {
+  background: none;
+  border: none;
+  min-height: 42px;
+  box-shadow: none;
+}
+.vistaSelect .p-select-dropdown {
+  width: 36px;
+  flex: none;
+  color: var(--dim);
+}
+.vistaSelect .p-select-dropdown svg {
+  width: 16px;
+  transition: transform 0.2s;
+}
+.vistaSelect.p-select-open .p-select-dropdown svg {
+  transform: rotate(180deg);
+}
+.vistaDate.p-datepicker input {
+  width: 100%;
+  padding: 10px 36px 10px 12px;
+  line-height: 1.4;
+}
+.vistaDate .p-datepicker-input-icon-container {
+  color: var(--action);
+  cursor: pointer;
+  right: 12px;
+}
+.vistaDate svg {
+  width: 17px;
+  height: 17px;
+}
+.vistaDate.clockField .p-datepicker-clear-icon {
+  right: 32px;
+}
+.vistaDate.clockField input {
+  padding-right: 29px;
+}
+.dateTime .vistaDate:first-child {
+  flex: 1.35;
+}
+.dateTime .vistaDate:last-child {
+  flex: 1;
+}
+.vistaDate.clockField {
+  max-width: 190px;
+}
+.editMeta .vistaSelect.p-select {
+  background: none;
+  margin: 0;
+  border: 0;
+}
+.editMeta .vistaSelect .p-select-label {
+  padding-left: 0;
+}
+.editMeta .p-select-dropdown {
+  width: 18px;
+}
+.editScroll .vistaSelect.localTime {
+  width: min(195px, 100%);
+}
+.vistaPortal {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1100;
+}
+.vistaPortal > * {
+  pointer-events: auto;
+}
+.vistaPortal :is(.vistaMenu, .vistaCalendar) {
+  background: white;
+  color: var(--ink);
+  border: 1px solid #e0e9ef;
+  border-radius: 13px;
+  box-shadow:
+    0 12px 36px #0f2d481f,
+    0 2px 8px #0f2d480a;
+  max-width: calc(100vw - 20px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  font-size: 15px;
+}
+.vistaMenu.p-select-overlay {
+  min-width: var(--menu-width, 155px) !important;
+}
+.vistaMenu .p-select-list-container {
+  max-height: inherit;
+}
+.vistaMenu .p-select-list {
+  padding: 5px;
+  gap: 1px;
+}
+.vistaMenu .p-select-option {
+  gap: 12px;
+  border-radius: 8px;
+  min-height: 43px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  padding: 9px 12px;
+  line-height: 1.45;
+}
+.vistaMenu .p-select-option svg {
+  width: 17px;
+}
+.vistaMenu .p-select-option.p-focus {
+  color: var(--ink);
+  background: var(--mist);
+}
+.vistaMenu .p-select-option.p-select-option-selected {
+  background: var(--selected);
+  color: #224f70;
+  font-weight: 600;
+}
+.vistaCalendar.p-datepicker-panel {
+  --p-datepicker-date-selected-background: var(--action);
+  padding: 10px;
+}
+.vistaCalendar.p-datepicker-panel button {
+  min-height: 34px;
+  min-width: 32px;
+}
+.vistaCalendar .p-datepicker-weekday {
+  font-size: 13px;
+  color: var(--dim);
+}
+.vistaCalendar .p-datepicker-day-cell {
+  padding: 1px;
+}
+.vistaCalendar .p-datepicker-day {
+  width: 36px;
+  height: 36px;
+}
+.vistaCalendar .p-datepicker-header {
+  padding: 2px 0 6px;
+}
+.vistaCalendar .p-datepicker-time-picker {
+  padding: 6px 0 0;
+}
+.p-checkbox,
+.p-toggleswitch {
+  flex: none;
+}
+:is(.p-checkbox, .p-toggleswitch) input[type='checkbox'] {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  min-height: 0;
+  cursor: pointer;
+}
+.p-checkbox.p-checkbox-checked .p-checkbox-box,
+.p-toggleswitch.p-toggleswitch-checked .p-toggleswitch-slider {
+  background: var(--action);
+  border-color: var(--action);
+}
+.uploadField {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  color: var(--action);
+  cursor: pointer;
+  background: var(--mist);
+  border: 1px dashed #9aafbe;
+  border-radius: 10px;
+}
+.uploadField:focus-within {
+  outline: 2px solid var(--action);
+}
+.vistaConfirm p {
+  line-height: 1.8;
+}
+:where(button, a).back {
+  gap: 3px;
+  justify-content: flex-start;
+  min-height: 44px;
+  margin-left: -5px;
+}
+.back svg {
+  width: 18px;
+}
+@media (max-width: 600px) {
+  .vistaDate.p-datepicker input {
+    padding-left: 8px;
+    padding-right: 27px;
+  }
+  .vistaDate .p-datepicker-input-icon-container {
+    right: 8px;
+  }
+  .vistaDate.clockField:has(.p-datepicker-clear-icon) .p-datepicker-input-icon-container {
+    display: none;
+  }
+  .vistaDate.clockField .p-datepicker-clear-icon {
+    right: 8px;
+  }
+  .vistaSelect .p-select-label {
+    padding-left: 9px;
+  }
+  .vistaSelect .p-select-dropdown {
+    width: 27px;
+  }
+
+  .vistaPortal .vistaCalendar {
+    padding: 8px;
+  }
+  .vistaCalendar .p-datepicker-day {
+    height: min(10vw, 38px);
+    width: min(10vw, 38px);
+  }
+  .mateFilter .vistaSelect .p-select-label {
+    font-size: 14px;
+  }
+}
+
+details > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details > summary svg {
+  width: 16px;
+  transition: transform 0.2s;
+}
+details[open] > summary svg {
+  transform: rotate(180deg);
+}
